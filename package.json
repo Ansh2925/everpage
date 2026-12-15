@@ -2,7 +2,7 @@
   "name": "everpage",
   "version": "1.0.0",
   "private": true,
-  "description": "Official website for the Journal mobile application",
+  "description": "Official website for the Everpage mobile application",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

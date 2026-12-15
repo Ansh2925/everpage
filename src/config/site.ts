@@ -1,4 +1,4 @@
-export const SITE_NAME = "Journal";
+export const SITE_NAME = "Everpage";
 
 /**
  * Centralized public site URL.

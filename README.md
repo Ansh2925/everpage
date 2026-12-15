@@ -1,6 +1,6 @@
-# Journal — Official Product & Legal Website
+# Everpage — Official Product & Legal Website
 
-The official public website for the **Journal** mobile application, built with Next.js (App Router), TypeScript, Tailwind CSS, Framer Motion, and Lucide React.
+The official public website for the **Everpage** mobile application, built with Next.js (App Router), TypeScript, Tailwind CSS, Framer Motion, and Lucide React.
 
 All public routes (`/`, `/privacy`, `/terms`, `/contact`) are statically renderable without authentication and structured for Google OAuth verification and Vercel deployment.
 

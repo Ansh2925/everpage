@@ -2,7 +2,12 @@
 
 import React, { useId, useRef, useState } from "react";
 import { CheckCircle2, Mail, AlertCircle } from "lucide-react";
-import { HELLO_EMAIL, PRIVACY_EMAIL, SUPPORT_EMAIL } from "@/config/site";
+import {
+  HELLO_EMAIL,
+  PRIVACY_EMAIL,
+  SITE_NAME,
+  SUPPORT_EMAIL,
+} from "@/config/site";
 
 export type InquiryTopic = "general" | "support" | "privacy" | "feedback";
 
@@ -173,7 +178,7 @@ export function ContactForm() {
   };
 
   const mailtoSubject = encodeURIComponent(
-    `[${selectedTopic.label}] Message from ${values.name || "Journal User"}`
+    `[${selectedTopic.label}] Message from ${values.name || `${SITE_NAME} User`}`
   );
   const mailtoBody = encodeURIComponent(values.message);
 
