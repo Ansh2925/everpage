@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #faf7f2;
+  --surface-cream: #f4eee4;
+  --surface-beige: #eae1d2;
+  --surface-card: #fffdf9;
+  --ink-primary: #221e1b;
+  --ink-secondary: #585048;
+  --ink-muted: #746a61;
+  --accent-brown: #7c583b;
+  --accent-espresso: #5b3e28;
+  --accent-tint: #f0e6d8;
+  --border-paper: #e3dacb;
+  --border-strong: #cfc2ae;
+  --focus-ring: #5b3e28;
+}
+
+@theme inline {
+  --font-serif: var(--font-newsreader), Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-paper: var(--bg-paper);
+  --color-cream: var(--surface-cream);
+  --color-beige: var(--surface-beige);
+  --color-card: var(--surface-card);
+  --color-ink: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-accent: var(--accent-brown);
+  --color-accent-dark: var(--accent-espresso);
+  --color-accent-tint: var(--accent-tint);
+  --color-border-paper: var(--border-paper);
+  --color-border-strong: var(--border-strong);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Accessible focus indicator across all interactive controls */
+:where(a:any-link, button, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2.5px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+/* Visually hidden utility (visible on focus for skip links) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Subtle editorial notebook ruled background */
+.paper-ruled {
+  background-image: linear-gradient(
+    to bottom,
+    transparent 31px,
+    rgba(124, 88, 59, 0.08) 32px
+  );
+  background-size: 100% 32px;
+}
+
+/* Subtle dot-grid page surface */
+.paper-dots {
+  background-image: radial-gradient(
+    rgba(124, 88, 59, 0.14) 1px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+}
+
+@media (forced-colors: active) {
+  [aria-current="page"] {
+    outline: 2px solid CanvasText;
+    outline-offset: 2px;
+  }
+}
